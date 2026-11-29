@@ -249,5 +249,7 @@ Staff: boutique and kitchen updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
